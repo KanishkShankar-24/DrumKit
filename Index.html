@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🥁Drum Kit🥁</h1>
+
+<div class="drum-container">
+    <div class="drum" onclick="playSound('kick')">
+        <img src="pic/kick.png">
+        kick(A)
+    </div>
+    <div class="drum" onclick="playSound('snare')">
+        <img src="pic/crash.png">
+        Snare(S)
+    </div>
+    <div class="drum" onclick="playSound('hihat')">
+        <img src="pic/snare.png">
+        Hi-Hat(D)
+    </div>
+    <div class="drum" onclick="playSound('tom')">
+        <img src="pic/tom1.png">
+        Tom(F)
+    </div>
+    <div class="drum" onclick="playSound('tom-3')">
+        <img src="pic/tom2.png">
+        Tom(g)
+    </div>
+    <div class="drum" onclick="playSound('tom-4')">
+        <img src="pic/tom3.png">
+        Tom(h)
+    </div>
+    <div class="drum" onclick="playSound('crash')">
+        <img src="pic/tom4.png">
+        Crash(ENTER)
+    </div>
+</div>
+
+<audio id="kick"  src="sounds/kick-bass.mp3"></audio>
+<audio id="snare" src="sounds/crash.mp3"></audio>
+<audio id="hihat" src="sounds/snare.mp3"></audio>
+<audio id="tom"   src="sounds/tom-1.mp3"></audio>
+<audio id="tom-3"   src="sounds/tom-2.mp3"></audio>
+<audio id="tom-4"   src="sounds/tom-3.mp3"></audio>
+<audio id="crash" src="sounds/tom-4.mp3"></audio>
+<br><br><br><br><br><br>
+<p>Music is lobe😎</p>
+
+<script src="script.js"></script>
+</body>
+</html>
